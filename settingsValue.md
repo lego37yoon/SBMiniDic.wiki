@@ -30,6 +30,23 @@
 | stdict | 참, 거짓 | 부분적 | lang: kr, use: kr인 쌍에 한해 국립국어원 표준국어대사전을 사용할지 여부를 설정합니다. |
 | stdictOptions | 객체 | X | 객체 내부에는 "api" 키 값이 들어갈 수 있습니다. 임의의 API 키를 사용하고 싶은 경우 기입합니다. |
 
+### `translationSettings`
+
+| 명칭 | 자료형 | 설명 |
+| --- | --- | --- |
+| provider | 배열 - 객체 | 배열 안에 객체만이 허용되며, 번역 공급자별 설정이 기재됩니다. 객체 안 내용은 아래 provider 문단을 참조하세요. |
+
+#### `provider`
+
+| 명칭 | 자료형 | 필수 여부 | 설명 |
+| --- | --- | --- | --- |
+| company | 문자열 | O | "kakaodev", "naver", "google" 설정 값이 가능하며 각각 Kakao Developers, 네이버 파파고, Google Cloud Translation을 뜻합니다. kakaodev 값은 2023년 6월 30일 부로 사용 불가합니다. |
+| api | 문자열 | 부분적 | API 키 값을 저장합니다. 네이버는 형식이 달라 사용하지 않습니다. |
+| id | 문자열 | X | Client ID 값을 저장합니다. 네이버 설정 시에만 사용합니다. |
+| secret | 문자열 | X | Client Secret 값을 저장합니다. 네이버 설정 시에만 사용합니다. |
+| srcLang | 문자열 | O | 번역할 언어를 저장합니다. 자동 감지의 경우 "auto"로 설정합니다. |
+| targetLang | 문자열 | O | 번역 결과로 받을 언어를 저장합니다. |
+
 ### `appearance`
 
 | 명칭 | 자료형 | 설명 |
