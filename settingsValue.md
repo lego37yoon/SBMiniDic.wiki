@@ -34,6 +34,7 @@
 
 | 명칭 | 자료형 | 설명 |
 | --- | --- | --- |
+| current | 문자열 | 현재 번역 공급자를 가리킵니다. 아래 provider 문단의 company 문자열과 일치해야 합니다. |
 | provider | 배열 - 객체 | 배열 안에 객체만이 허용되며, 번역 공급자별 설정이 기재됩니다. 객체 안 내용은 아래 provider 문단을 참조하세요. |
 
 #### `provider`
@@ -100,6 +101,7 @@
     ]
 },
 "translationSettings": {
+    current: "kakaodev",
     provider: [
         {
             "company": "kakaodev",
