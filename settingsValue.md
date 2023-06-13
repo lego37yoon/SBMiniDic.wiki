@@ -8,7 +8,7 @@
 
 | 명칭 | 자료형 | 설명 |
 | --- | --- | --- |
-| platformMode | 문자열 | "dictionary" 혹은 "translate" 값이 올 수 있습니다. 사전 모드 혹은 번역 모드를 선택하는 모드입니다. |
+| platformMode | 문자열 | "dic" 혹은 "translate" 값이 올 수 있습니다. 사전 모드 혹은 번역 모드를 선택하는 모드입니다. |
 | useOptions | 배열 | "dragToFind", "openNewTab", "rightClickMenu"만이 유효합니다. 드래그해서 찾기, 새 탭으로 더보기 열기, 오른쪽 클릭 메뉴로 찾기 옵션을 저장합니다. |
 | dictionarySettings | 객체 | 어학사전 설정입니다. 상세 내용은 하단 dictionarySettings 문단에서 확인하세요. |
 | translationSettings | 객체 | 번역 설정입니다. 상세 내용은 하단 translationSettings 문단에서 확인하세요. |
