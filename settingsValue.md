@@ -77,7 +77,7 @@
 ## 한눈에 보기
 
 ```
-"platformMode": "dictionary" / "translate",
+"platformMode": "dic" / "translate",
 "useOptions": [
     "dragToFind", "openNewTab", "rightClickMenu"
 ],
