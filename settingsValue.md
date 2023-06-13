@@ -35,13 +35,12 @@
 | 명칭 | 자료형 | 설명 |
 | --- | --- | --- |
 | current | 문자열 | 현재 번역 공급자를 가리킵니다. 아래 provider 문단의 company 문자열과 일치해야 합니다. |
-| provider | 배열 - 객체 | 배열 안에 객체만이 허용되며, 번역 공급자별 설정이 기재됩니다. 객체 안 내용은 아래 provider 문단을 참조하세요. |
+| provider | 객체 | 번역 공급자별 설정이 기재됩니다. `kakaodev`, `naver`, `google` 키를 갖는 문자열이 아래 `provider` 문단 안의 내용을 갖습니다. |
 
 #### `provider`
 
 | 명칭 | 자료형 | 필수 여부 | 설명 |
 | --- | --- | --- | --- |
-| company | 문자열 | O | "kakaodev", "naver", "google" 설정 값이 가능하며 각각 Kakao Developers, 네이버 파파고, Google Cloud Translation을 뜻합니다. kakaodev 값은 2023년 6월 30일 부로 사용 불가합니다. |
 | api | 문자열 | 부분적 | API 키 값을 저장합니다. 네이버는 형식이 달라 사용하지 않습니다. |
 | id | 문자열 | X | Client ID 값을 저장합니다. 네이버 설정 시에만 사용합니다. |
 | secret | 문자열 | X | Client Secret 값을 저장합니다. 네이버 설정 시에만 사용합니다. |
