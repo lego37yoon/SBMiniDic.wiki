@@ -11,6 +11,6 @@
 
 ## 개발 참여하기
 
-- [기본 기여 방법](Howto_contribute)
+- [프로젝트 기여 방법](Howto_contribute)
 - [설정 파일 저장 구조](settingsValue)
 - [개발 환경 설정 및 폴더 구조](environmentSetup)
