@@ -16,8 +16,6 @@ Firefox 브라우저 내 `about:debugging` 페이지에서 임시 부가기능 �
 
 ## 폴더 구조
 
-### 최상단(Root)
-
 최상단 폴더에는 다음과 같은 항목이 존재합니다. 앞에 `/` 기호가 붙은 것은 폴더, 없는 것은 파일입니다.
 
 | 이름 | 설명 |
@@ -30,7 +28,7 @@ Firefox 브라우저 내 `about:debugging` 페이지에서 임시 부가기능 �
 | manifest.json | 부가기능의 기본 정보 파일입니다. 앱 이름, 버전, 필요 권한, 설명, ID, 일부 설정 등이 포함됩니다. |
 | README.md | 기본 안내사항을 안내합니다. 별도 문서로 분리가 필요한 내용은 여기 위키에 저장합니다. |
 
-#### `_locales`
+### `_locales`
 
 WebExtensions 기능 중 [i18n API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Internationalization)를 이용하여 다국어 지원을 하기 위한 폴더입니다. 다음과 같이 정하여 사용합니다.
 
@@ -47,7 +45,7 @@ WebExtensions 기능 중 [i18n API](https://developer.mozilla.org/en-US/docs/Moz
 
 다만, 언어코드 내부에 `README.md` 등 각 언어별 번역자가 별도로 제정한 번역 기여 안내서(styleguide)를 작성하여 안내할 수 있습니다.
 
-#### `contents`
+### `contents`
 
 주요 기능 및 라이브러리를 담는 폴더입니다. 아래와 같은 폴더 구조로 되어 있습니다.
 
@@ -70,7 +68,7 @@ WebExtensions 기능 중 [i18n API](https://developer.mozilla.org/en-US/docs/Moz
 | `/scripts` | 기능이 복수(2개 이상)의 JavaScript 파일을 요구하는 경우 분리합니다. |
 | `/css` | 기능이 복수(2개 이상)의 CSS 파일을 요구하는 경우 분리합니다. |
 
-#### `resources`
+### `resources`
 
 아이콘, 글꼴 등 정적 파일을 담는 폴더입니다. 아래와 같은 하위 폴더를 갖습니다.
 
